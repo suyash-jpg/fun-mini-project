@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Day Predictor AI 🤖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Day Predictor AI 🤖</h1>
+    <p>Tomorrow is which day?</p>
+
+    <div class="days">
+        <button onclick="selectDay('Monday')">Monday</button>
+        <button onclick="selectDay('Tuesday')">Tuesday</button>
+        <button onclick="selectDay('Wednesday')">Wednesday</button>
+        <button onclick="selectDay('Thursday')">Thursday</button>
+        <button onclick="selectDay('Friday')">Friday</button>
+        <button onclick="selectDay('Saturday')">Saturday</button>
+        <button onclick="selectDay('Sunday')">Sunday</button>
+    </div>
+
+    <button class="predict" onclick="startPrediction()">🔮 Predict</button>
+</div>
+
+<div id="loaderPopup" class="popup hidden">
+    <div class="popup-box">
+        <div class="spinner"></div>
+        <p id="loadingText">Initializing AI...</p>
+
+        <div class="progress-bar">
+            <div id="progress"></div>
+        </div>
+    </div>
+</div>
+
+
+<div id="resultPopup" class="popup hidden">
+    <div class="popup-box result-box">
+        <h1>🎉 YOU'RE RIGHT!</h1>
+        <p id="finalText"></p>
+
+        <button class="badge">Certified Time Decoder</button>
+
+        <div class="quote">
+            "Your IQ is higher than 99.9% of all humanity."
+        </div>
+
+        <button class="restart" onclick="resetApp()">🔄</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

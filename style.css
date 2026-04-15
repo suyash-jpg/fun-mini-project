@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f8cdd1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    width: 320px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.days {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin: 20px 0;
+}
+
+button {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+button.active {
+    background: #2575fc;
+    color: white;
+}
+
+.predict {
+    width: 100%;
+    background: black;
+    color: white;
+}
+
+.popup {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hidden {
+    display: none;
+}
+
+.popup-box {
+    background: #f2f2f2;
+    padding: 30px;
+    border-radius: 20px;
+    width: 300px;
+    text-align: center;
+}
+
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #ddd;
+    border-top: 5px solid #2575fc;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: auto;
+}
+
+@keyframes spin {
+    100% { transform: rotate(360deg); }
+}
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background: white;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+#progress {
+    height: 100%;
+    width: 0%;
+    background: red;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.result-box h1 {
+    color: green;
+}
+
+.badge {
+    background: red;
+    color: white;
+    padding: 8px;
+    margin: 10px 0;
+}
+
+.quote {
+    background: gold;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+.restart {
+    background: #2575fc;
+    color: white;
+    font-size: 18px;
+}
